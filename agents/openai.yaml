@@ -1,0 +1,15 @@
+interface:
+  display_name: Onepage Resume
+  short_description: Generate a one-page resume from resume text or multiple files
+    with default first-draft output, style selection, HTML/PDF export, and single-page
+    validation.
+  default_prompt: Use onepage-resume for this task.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
